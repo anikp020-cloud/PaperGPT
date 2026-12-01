@@ -1,0 +1,25 @@
+# --- Core UI ---
+streamlit==1.41.1
+
+# --- PDF extraction (page-aware) ---
+PyMuPDF==1.25.2
+
+# --- LangChain: chunking, retrieval, chain orchestration ---
+langchain==0.3.27
+langchain-core==0.3.75
+langchain-community==0.3.27
+langchain-text-splitters==0.3.11
+
+# --- Vector store ---
+chromadb==0.5.23
+
+# --- Google Gemini (embeddings + LLM) ---
+# NOTE: model IDs move fast. Gemini 1.5 is fully shut down (404).
+# LLM defaults to the `gemini-flash-latest` alias so it never points at a dead model.
+# langchain-google-genai pulls its own compatible google-genai/google-generativeai
+# dependency automatically -- pinning both separately caused a resolver conflict.
+langchain-google-genai==2.1.12
+
+# --- Env + token counting ---
+python-dotenv==1.0.1
+tiktoken==0.8.0

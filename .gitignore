@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Runtime data
+data/
+vectorstore/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
